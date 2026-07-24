@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập K8: Tính Chỉ Số BMI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Kiểm tra chỉ số BMI</h2>
+        
+        <div class="input-group">
+            <label for="weight">Cân nặng (kg):</label>
+            <input type="number" id="weight" step="0.1" placeholder="Ví dụ: 65">
+        </div>
+        
+        <div class="input-group">
+            <label for="height">Chiều cao (m):</label>
+            <!-- Lưu ý chiều cao tính bằng mét -->
+            <input type="number" id="height" step="0.01" placeholder="Ví dụ: 1.75"> 
+        </div>
+        
+        <button id="calculateBtn">Tính BMI</button>
+        
+        <!-- Khối hiển thị kết quả ban đầu được ẩn đi -->
+        <div id="result" class="result-box hidden">
+            <p>Chỉ số BMI: <span id="bmiValue"></span></p>
+            <p>Phân loại: <strong id="bmiCategory"></strong></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
